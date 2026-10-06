@@ -1,3 +1,5 @@
+package app;
+
 import jade.core.Agent;
 
 public class BookBuyerAgent extends Agent {
