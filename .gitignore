@@ -2,6 +2,8 @@
 target/
 .project
 .settings
+.classpath
+bin/
 
 jade/doc/
 jade/Licence

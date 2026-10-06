@@ -3,7 +3,8 @@
 .PHONY: run mvn
 
 run:
-	javac -cp "jade/lib/jade.jar" src/main/java/BookBuyerAgent.java
+	mkdir -p ./bin
+	javac -cp "jade/lib/jade.jar" -d bin/ src/main/java/BookBuyerAgent.java
 
 mvn:
 	mvn compile exec:java \
