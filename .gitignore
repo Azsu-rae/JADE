@@ -1,4 +1,7 @@
 
+target/
+.project
+.settings
 
 jade/doc/
 jade/Licence
