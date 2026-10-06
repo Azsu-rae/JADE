@@ -1,6 +1,6 @@
 
 
-.PHONY: run mvn jade-install
+.PHONY: run mvn container
 
 run:
 	mkdir -p ./bin
@@ -9,12 +9,6 @@ run:
 
 container:
 	java -cp ./jade/lib/jade.jar jade.Boot -gui
-
-jade-install:
-	mvn install:install-file \
-  -Dfile=jade/lib/jade.jar \
-  -DgroupId=com.tilab.jade -DartifactId=jade \
-  -Dversion=4.6.0 -Dpackaging=jar
 
 mvn:
 	mvn compile exec:java \
