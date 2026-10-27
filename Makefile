@@ -2,10 +2,22 @@
 
 .PHONY: run mvn container
 
-run:
+consumerAgent:
 	mkdir -p ./bin
-	javac -cp "jade/lib/jade.jar" -d bin/ src/main/java/app/BookBuyerAgent.java src/main/java/Main.java
-	java -cp "jade/lib/jade.jar:./bin/" Main
+	javac -cp "jade/lib/jade.jar" -d bin/ src/main/java/agent/BookBuyerAgent.java
+	java -cp "jade/lib/jade.jar:./bin/" jade.Boot -agents buyer:BookBuyerAgent
+
+SMAMain:
+	mkdir -p ./bin
+	# javac -cp "jade/lib/jade.jar" -d bin/ src/main/java/agent/BookBuyerAgent.java src/main/java/Main.java
+	javac -cp "jade/lib/jade.jar" -d bin/ src/main/java/container/SMAMainContainer.java
+	java -cp "jade/lib/jade.jar:./bin/" container.SMAMainContainer
+
+Simple:
+	mkdir -p ./bin
+	# javac -cp "jade/lib/jade.jar" -d bin/ src/main/java/agent/BookBuyerAgent.java src/main/java/Main.java
+	javac -cp "jade/lib/jade.jar" -d bin/ src/main/java/container/SimpleContainer.java
+	java -cp "jade/lib/jade.jar:./bin/" container.SimpleContainer
 
 container:
 	java -cp ./jade/lib/jade.jar jade.Boot -gui
