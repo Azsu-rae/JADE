@@ -11,3 +11,10 @@ Since the remote repository can cause issues, install JADE into your local repos
 ```
 
 The rest should work out as is.
+
+
+# Test
+
+- Configurer la variable d'environnement pour JADE
+- Lancer le MainContainer avec la ligne de commande
+- Lancer un SimpleContainer

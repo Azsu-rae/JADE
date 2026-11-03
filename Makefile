@@ -7,6 +7,11 @@ consumerAgent:
 	javac -cp "jade/lib/jade.jar" -d bin/ src/main/java/agent/BookBuyerAgent.java
 	java -cp "jade/lib/jade.jar:./bin/" jade.Boot -agents buyer:BookBuyerAgent
 
+consumerContainer:
+	mkdir -p ./bin
+	javac -cp "jade/lib/jade.jar" -d bin/ src/main/java/agent/ConsumerContainer.java src/main/java/agent/ConsumerAgent1.java
+	java -cp "jade/lib/jade.jar:./bin/" agent.ConsumerContainer
+
 SMAMain:
 	mkdir -p ./bin
 	# javac -cp "jade/lib/jade.jar" -d bin/ src/main/java/agent/BookBuyerAgent.java src/main/java/Main.java

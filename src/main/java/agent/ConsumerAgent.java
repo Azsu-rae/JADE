@@ -3,16 +3,18 @@ package agent;
 import jade.core.Agent;
 import jade.core.Location;
 
-public class BookBuyerAgent extends Agent {
+// this.getArguments()[0];
+
+public class ConsumerAgent extends Agent {
 
     // initializes the agent with behaviors, intentions, and goals
     @Override protected void setup() {
-        System.out.println("Hello! Buyer-agent " + getAID().getName() + " is ready.");
+        System.out.println("Hello! consumer agent  " + getAID().getName() + " is ready.");
     }
 
     // executes tasks before agent's destruction
     @Override protected void takeDown() {
-        System.out.println("Buyer-agent " + getAID().getName() + " terminating.");
+        System.out.println("consumer agent  " + getAID().getName() + " terminating.");
     }
 
     // end of agent's lifecycle, automatically calls takeDown
